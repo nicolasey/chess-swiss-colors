@@ -9,7 +9,8 @@
     "url": "git+https://github.com/nicolasey/chess-swiss-colors.git"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "typescript": "^7"
   },
   "peerDependencies": {
     "typescript": "^5.0.0 || ^7.0.0"
